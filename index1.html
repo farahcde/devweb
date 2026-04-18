@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Générateur de CV dynamique</title>
+
+<link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+<div class="container">
+
+ <div class="formulaire">
+    <h2>Créer votre CV</h2>
+
+    <input type="text" id="nom" placeholder="Nom">
+    <input type="text" id="prenom" placeholder="Prénom">
+    <input type="email" id="email" placeholder="Email">
+    <input type="text" id="tel" placeholder="Téléphone">
+
+    <textarea id="profil" placeholder="Profil"></textarea>
+
+    <h3>Expériences</h3>
+    <button onclick="addExp()">Ajouter expérience</button>
+    <div id="expContainer"></div>
+
+    <h3>Compétences</h3>
+    <button onclick="addSkill()">Ajouter compétence</button>
+    <div id="skillContainer"></div>
+
+    <button onclick="printCV()">🖨️ Imprimer / Télécharger</button>
+</div>
+
+<div class="cv" id="cv">
+    <h1 id="cvNom">Nom Prénom</h1>
+    <p id="cvEmail"></p>
+    <p id="cvTel"></p>
+
+    <div class="section">
+        <h3>Profil</h3>
+        <p id="cvProfil"></p>
+    </div>
+
+    <div class="section">
+        <h3>Expériences</h3>
+        <div id="cvExp"></div>
+    </div>
+
+    <div class="section">
+        <h3>Compétences</h3>
+        <ul id="cvSkills"></ul>
+    </div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
